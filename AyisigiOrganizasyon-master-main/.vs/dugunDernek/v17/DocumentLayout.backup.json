@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E06C5140-3BB2-438C-AA90-2DDED5E6E427}|Repositories\\Repositories.csproj|c:\\users\\tunahan\\downloads\\ayisigiorganizasyon-master-main (1)\\ayisigiorganizasyon-master-main\\repositories\\repositorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E06C5140-3BB2-438C-AA90-2DDED5E6E427}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142355_IlkKurulum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AyisigiApp\\Migrations\\20260120142355_IlkKurulum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142213_Cozum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AyisigiApp\\Migrations\\20260120142213_Cozum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142110_SyncPendingChanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AyisigiApp\\Migrations\\20260120142110_SyncPendingChanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142001_SyncLocalChanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AyisigiApp\\Migrations\\20260120142001_SyncLocalChanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0580598-8FB5-4034-8B89-0DC0019D589E}|Presentation\\Presentation.csproj|c:\\users\\tunahan\\downloads\\ayisigiorganizasyon-master-main (1)\\ayisigiorganizasyon-master-main\\presentation\\assemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0580598-8FB5-4034-8B89-0DC0019D589E}|Presentation\\Presentation.csproj|solutionrelative:presentation\\assemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0580598-8FB5-4034-8B89-0DC0019D589E}|Presentation\\Presentation.csproj|c:\\users\\tunahan\\downloads\\ayisigiorganizasyon-master-main (1)\\ayisigiorganizasyon-master-main\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A0580598-8FB5-4034-8B89-0DC0019D589E}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.101\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositoryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\Repositories\\RepositoryContext.cs",
+              "RelativeDocumentMoniker": "Repositories\\RepositoryContext.cs",
+              "ToolTip": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\Repositories\\RepositoryContext.cs",
+              "RelativeToolTip": "Repositories\\RepositoryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:25:32.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260120142355_IlkKurulum.cs",
+              "DocumentMoniker": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142355_IlkKurulum.cs",
+              "RelativeDocumentMoniker": "AyisigiApp\\Migrations\\20260120142355_IlkKurulum.cs",
+              "ToolTip": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142355_IlkKurulum.cs",
+              "RelativeToolTip": "AyisigiApp\\Migrations\\20260120142355_IlkKurulum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:23:55.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260120142213_Cozum.cs",
+              "DocumentMoniker": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142213_Cozum.cs",
+              "RelativeDocumentMoniker": "AyisigiApp\\Migrations\\20260120142213_Cozum.cs",
+              "ToolTip": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142213_Cozum.cs",
+              "RelativeToolTip": "AyisigiApp\\Migrations\\20260120142213_Cozum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:22:13.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260120142110_SyncPendingChanges.cs",
+              "DocumentMoniker": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142110_SyncPendingChanges.cs",
+              "RelativeDocumentMoniker": "AyisigiApp\\Migrations\\20260120142110_SyncPendingChanges.cs",
+              "ToolTip": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142110_SyncPendingChanges.cs",
+              "RelativeToolTip": "AyisigiApp\\Migrations\\20260120142110_SyncPendingChanges.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:21:10.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260120142001_SyncLocalChanges.cs",
+              "DocumentMoniker": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142001_SyncLocalChanges.cs",
+              "RelativeDocumentMoniker": "AyisigiApp\\Migrations\\20260120142001_SyncLocalChanges.cs",
+              "ToolTip": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\AyisigiApp\\Migrations\\20260120142001_SyncLocalChanges.cs",
+              "RelativeToolTip": "AyisigiApp\\Migrations\\20260120142001_SyncLocalChanges.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:20:01.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssemblyReference.cs",
+              "DocumentMoniker": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\Presentation\\AssemblyReference.cs",
+              "RelativeDocumentMoniker": "Presentation\\AssemblyReference.cs",
+              "ToolTip": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\Presentation\\AssemblyReference.cs",
+              "RelativeToolTip": "Presentation\\AssemblyReference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:49:00.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.101\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.101\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.101\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.101\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAEwAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-07T13:01:45.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\Tunahan\\Downloads\\AyisigiOrganizasyon-master-main (1)\\AyisigiOrganizasyon-master-main\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T12:59:19.958Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
